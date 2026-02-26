@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Workshop 2026 - Event Registration</title>
+</head>
+<body>
+
+    <!-- Event Title and Description -->
+    <h1>Tech Workshop 2026</h1>
+    <p>
+        Welcome to Tech Workshop 2026! This event is designed to help students 
+        and professionals enhance their front-end development skills through 
+        interactive sessions and hands-on practice.
+    </p>
+
+    <!-- Event Information Section -->
+    <h2>Event Information</h2>
+    <table border="1">
+        <tr>
+            <th>Event Date</th>
+            <td>15 March 2026</td>
+        </tr>
+        <tr>
+            <th>Time</th>
+            <td>10:00 AM – 4:00 PM</td>
+        </tr>
+        <tr>
+            <th>Venue</th>
+            <td>Main Auditorium, ABC College</td>
+        </tr>
+        <tr>
+            <th>Organizer</th>
+            <td>Department of Computer Science</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <h2>Event Registration Form</h2>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><strong>Personal Information</strong></legend>
+
+            <label>Name:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Phone Number:</label><br>
+            <input type="tel" name="phone" required><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </fieldset>
+
+        <br>
+
+        <!-- Event Selection -->
+        <fieldset>
+            <legend><strong>Event Selection</strong></legend>
+
+            <label>Select Event:</label><br>
+            <select name="event">
+                <option value="frontend">Front-End Development</option>
+                <option value="backend">Back-End Development</option>
+                <option value="uiux">UI/UX Design</option>
+            </select>
+            <br><br>
+
+            <label>Mode of Participation:</label><br>
+            <input type="radio" name="mode" value="Online"> Online
+            <input type="radio" name="mode" value="Offline"> Offline
+        </fieldset>
+
+        <br>
+
+        <!-- Additional Details -->
+        <fieldset>
+            <legend><strong>Additional Details</strong></legend>
+
+            <label>College / Company Name:</label><br>
+            <input type="text" name="organization"><br><br>
+
+            <label>Upload ID Proof:</label><br>
+            <input type="file" name="idproof"><br><br>
+
+            <label>Comments / Expectations:</label><br>
+            <textarea name="comments" rows="4" cols="40"></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Declaration Checkbox -->
+        <input type="checkbox" name="declaration" required>
+        I confirm that the above details are correct.
+        <br><br>
+
+        <!-- Form Controls -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <!-- Registered Participants Section (Static Placeholder) -->
+    <h2>Registered Participants</h2>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Event</th>
+            <th>Mode</th>
+        </tr>
+        <tr>
+            <td>Rahul Kumar</td>
+            <td>rahul@email.com</td>
+            <td>9876543210</td>
+            <td>Front-End Development</td>
+            <td>Online</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Contact Email: support@techworkshop.com</p>
+        <p>Help Desk Number: +91 98765 43210</p>
+        <p>&copy; 2026 Tech Workshop. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
